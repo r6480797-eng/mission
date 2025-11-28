@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f4f4f6;
+      color: #222;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #1b1b1d;
+      padding: 15px 40px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+    }
+
+    .logo {
+      width: 90px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #e0e0e0;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #00d0ff;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+      background: linear-gradient(to right, #0e0f11, #1f1f22);
+      color: #e0e0e0;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      color: #00aaff;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #ccc;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      background-color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+      border: 2px solid #d0d0d0;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      border-color: #00b8ff;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .caption {
+      text-align: center;
+      padding: 15px;
+    }
+
+    .caption h3 {
+      margin: 5px 0;
+      color: #0077aa;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .caption p {
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1b1b1d;
+      color: #aaa;
+      font-size: 0.85em;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5em;
+      }
+      .gallery {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <img class="logo" src="logo.jpeg" alt="MagnumTech Logo">
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profile.html">Profil</a></li>
+      <li><a href="Galery.html">Galeri</a></li>
+      <li><a href="Kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+
+  <h1><center>shop our product</center>
+  </h1><center><h1>PARFUME</h1>
+  <h3></h3></center>
+<div class="hero">
+</div><br><br>
+    <div style="display: flex; justify-content: center;">
+      <img src="8.jpeg" width="200px" height="200px">
+      <img src="7.jpeg" width="200px" height="200px">
+      <img src="9.webp" width="200px" height="200px">
+      <img src="10.avif" width="200px" height="200px">
+    </div><br><br>
+<h1><center>THE PARFUME</center></h1>
+<P><center>Wanginya tahan 12 jam</center></P>
+<center>
+  <div class="container">
+    <div class="box">
+      <div class="kanan">
+          <div class="col-4">
+          <h4><img src="1.jpeg" height="100" width="100"><a href="index.html"></a></h4>
+          <h3>Parfume </h3>
+          <h5>mission</h5>
+          </div>
+          <div class="col-4">
+          <h4><img src="11.jpg" height="100" width="100"><a href="index.html"></a></h4>
+          <h3>Parfume</h3>
+          <h5>mission</h5>
+          </div>
+          <div class="col-4">
+          <h4><img src="12.jpg" height="100" width="100"><a href="index.html"></a></h4>
+          <h3>Parfume</h3>
+          <h5>mission</h5>
+          </div>
+          <div class="col-4">
+          <h4><img src="9.webp" height="100" width="100"><a href="index.html"></a></h4>
+          <h3>Parfume </h3>
+          <h5>mission</h5>
+          </div>
+          
+    </div><br><br>
+    
+    </div>
+        </div>
+      </div>
+  </div>
+</center>
+  
+
+</body>
+</html>
